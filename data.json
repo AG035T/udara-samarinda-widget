@@ -1,8 +1,8 @@
 {
-  "value": 15.3,
+  "value": 5.9,
   "status": "Baik",
-  "trend": "Stabil",
-  "updated": "30 Nov 2026 · 15:00 WITA",
-  "checked": "30 Nov 2026 · 17:45 WITA",
+  "trend": "Menurun",
+  "updated": "30 Nov 2026 · 16:00 WITA",
+  "checked": "30 Nov 2026 · 18:00 WITA",
   "source": "https://www.bmkg.go.id/kualitas-udara/pm25"
 }
