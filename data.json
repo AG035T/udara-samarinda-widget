@@ -1,8 +1,8 @@
 {
-  "value": 5.2,
-  "status": "Baik",
-  "trend": "Stabil",
-  "updated": "04 Dec 2026 · 07:00 WITA",
-  "checked": "04 Dec 2026 · 09:30 WITA",
+  "value": 20.8,
+  "status": "Sedang",
+  "trend": "Meningkat",
+  "updated": "04 Dec 2026 · 08:00 WITA",
+  "checked": "04 Dec 2026 · 09:45 WITA",
   "source": "https://www.bmkg.go.id/kualitas-udara/pm25"
 }
